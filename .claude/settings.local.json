@@ -24,7 +24,10 @@
       "mcp__context7__query-docs",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:vercel.com)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Read(//c/node_apps//**)",
+      "Read(//c//**)",
+      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 40)"
     ]
   }
 }
